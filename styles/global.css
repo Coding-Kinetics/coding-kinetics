@@ -26,6 +26,16 @@
  * - other complimenting colors
  * **/
 
+/* global.css or base variables shared across your project */
+:root {
+    --text-main: #333; /* Primary text color */
+    --text-muted: #666; /* Secondary text color */
+    --bg-color: #f9f9f9; /* Background default */
+    --card-bg: #ffffff; /* Card background */
+    --accent-primary: #0073e6; /* Accent color for buttons and links */
+    --border-color: #e0e0e0; /* Border */
+}
+
 @font-face {
     font-family: 'Jost';
     src: url('../fonts/jost/Jost-Regular.ttf');

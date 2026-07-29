@@ -1,0 +1,191 @@
+/* Droidcon-Specific Styles */
+
+.event-header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.event-banner {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.event-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.event-subtitle {
+    font-size: 1.2rem;
+    color: var(--text-muted);
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.cta-button {
+    background-color: var(--accent-primary);
+    color: #fff;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.cta-button:hover {
+    background-color: #2563eb;
+}
+
+.cta-button-secondary {
+    color: var(--accent-primary);
+    background-color: transparent;
+    padding: 10px 20px;
+    border: 2px solid var(--accent-primary);
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.cta-button-secondary:hover {
+    background-color: var(--accent-primary);
+    color: #fff;
+}
+
+/* Cards Layout */
+.event-content {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.event-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.event-card {
+    flex: 1;
+    min-width: 300px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 20px;
+    color: var(--text-main);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.2s;
+}
+
+.event-card:hover {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.event-card h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+
+.event-card p {
+    font-size: 1rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.event-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.event-card ul li {
+    font-size: 1rem;
+    color: var(--text-main);
+    margin: 5px 0;
+    position: relative;
+    padding-left: 20px;
+}
+
+.event-card ul li::before {
+    content: '•';
+    color: var(--accent-primary);
+    position: absolute;
+    left: 0;
+    top: 0.2rem;
+}
+
+
+.waitlist-subscription {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    padding: 40px;
+    text-align: left;
+    margin: 40px auto;
+    max-width: 800px;
+    box-sizing: border-box;
+}
+
+.section-subtitle {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.waitlist-form {
+    margin-top: 20px;
+}
+
+.waitlist-form form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#waitlist-email {
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    width: 300px;
+    font-size: 16px;
+}
+
+.waitlist-button {
+    cursor: pointer;
+    border: none;
+}
+
+/* About Section */
+.about-section {
+    padding: 40px 20px;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    text-align: center;
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.about-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.copyright {
+    text-align: right;
+}
