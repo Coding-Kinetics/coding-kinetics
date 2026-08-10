@@ -69,6 +69,7 @@ $(document).ready(function() {
 
         $subscribe_screen.show();
         $page_under_construction.hide();
+        $patreon_popup.hide();
 
         // MailerLite renders its form asynchronously, so query the inputs
         // at click time and retry until the form is present.
@@ -87,6 +88,7 @@ $(document).ready(function() {
     $(".page-under-construction").click(function() {
         $page_under_construction.show();
         $subscribe_screen.hide();
+        $patreon_popup.hide();
     });
 
     let count = 0

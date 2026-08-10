@@ -577,7 +577,7 @@ li {
 	max-width: 400px;
 	height: auto;
 	background: white;
-	box-shadow: 8px 12px rgba(0,0,0,0.2);
+
 	margin-right: 1%;
 }
 
@@ -595,7 +595,8 @@ li {
 	margin-right: 25%;
 	background: #FFBF23;
 	border-radius: 8px;
-	height: 50%;
+	box-shadow: 8px 12px rgba(0,0,0,0.2);
+	height: 23%;
 }
 
 .popup-img {
