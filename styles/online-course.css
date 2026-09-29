@@ -56,7 +56,6 @@
 }
 
 .waitlist-subscription {
-    background-color: #f9f9f9;
     border-radius: 8px;
     padding: 40px;
     text-align: left;
@@ -100,6 +99,9 @@
     flex-grow: 1;
 }
 
+.hero-img {
+    width: 70%;
+}
 
 @media (max-width: 600px) {
     .online-courses-container {

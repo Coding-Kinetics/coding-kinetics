@@ -306,6 +306,19 @@ td {
 	display: inline-block;
 }
 
+.workshop_img {
+	margin: 0 !important;
+	padding: 0 !important;
+	overflow: hidden;
+}
+
+.workshop_img img {
+	width: 100%;
+	height: 150px;
+	object-fit: cover;
+	display: block;
+}
+
 /**
  * Work in Progress
  */
